@@ -7,7 +7,7 @@ def func(seconds):
 time1=time.perf_counter()
 t1=threading.Thread(target=func,args=[4])
 t2=threading.Thread(target=func,args=[2])
-t3=threading.Thread(target=func,args=[1])
+t3=threading.Thread(target=func,args=[5])
 time2=time.perf_counter()
 t1.start()
 t2.start()
