@@ -47,7 +47,7 @@
 
 def keyValue(**name):
     print(type(name))
-    for value in name.keys(): 
+    for value in name.values(): 
         print(f"Hello {value}",end=",")
 
 keyValue(name1="Aniket",name2="Sameer",name3="Sonu")

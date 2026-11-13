@@ -19,7 +19,7 @@ class Employee:
     
 e=Employee("Aniket")
 print(e)
-print(str(e))
+# print(str(e))
 print(repr(e))
 e()
 print(len(e))

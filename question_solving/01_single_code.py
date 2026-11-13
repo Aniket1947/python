@@ -1,7 +1,7 @@
-number=[2,5,7,1,3,4,6]
+num=int(input("Enter the Number:"))
 
-# number.sort()
-# print(number)
 
-n=sorted(number)
-print(n)
+if num < 5 or num  >10:
+    raise ValueError ("Value should be between 5 and 10.")     
+else:
+    print(num)
