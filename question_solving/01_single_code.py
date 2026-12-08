@@ -1,7 +1,7 @@
-num=int(input("Enter the Number:"))
+import time
 
+from plyer import notification
 
-if num < 5 or num  >10:
-    raise ValueError ("Value should be between 5 and 10.")     
-else:
-    print(num)
+while True:
+    notification.notify(title="Please drink some water",message="You have to drink some water every 1 hours.")
+    time.sleep(10)
