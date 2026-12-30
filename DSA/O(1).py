@@ -1,0 +1,2 @@
+marks=[76,87,78,93,88,72] #In This if the data may increase in future but the work load remain the same beacuse we are fretching only the first element of marks list.Example:-marks=[76,87,78,93,88,72,78,79,87,67] if the data get increase still the work load will remain the same.
+print(marks[0])
